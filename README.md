@@ -37,19 +37,23 @@ Mission    : Cybersecurity
 [+] RESEARCH
 [+] SECURE
 [+] IMPROVE
+📊 GITHUB STATISTICS
 
-📊 GITHUB STATS
-
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=alphasabbir01-dev&show_icons=true&theme=chartreuse-dark&hide_border=true)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=alphasabbir01-dev&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
+</p>---
 
 💻 MOST USED LANGUAGES
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=alphasabbir01-dev&layout=compact&theme=chartreuse-dark&hide_border=true)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alphasabbir01-dev&layout=compact&theme=chartreuse-dark&hide_border=true"/>
+</p>---
 
 🏆 GITHUB TROPHIES
 
-"Trophies" (https://github-profile-trophy.vercel.app/?username=alphasabbir01-dev&theme=matrix&no-frame=true&row=1)
-
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=alphasabbir01-dev&theme=matrix&no-frame=true&row=1"/>
+</p>
 ☠️ CONNECT WITH ME
 
 <p>

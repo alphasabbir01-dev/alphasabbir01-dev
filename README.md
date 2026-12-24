@@ -43,6 +43,8 @@ Mission    : Cybersecurity
 <img src="https://github-readme-stats.vercel.app/api?username=alphasabbir01-dev&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
 </p>---
 
+---
+
 💻 MOST USED LANGUAGES
 
 <p align="center">
@@ -53,17 +55,19 @@ Mission    : Cybersecurity
 
 <p align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=alphasabbir01-dev&theme=matrix&no-frame=true&row=1"/>
-</p>
+</p>---
+
 ☠️ CONNECT WITH ME
 
-<p>
+<p align="center">
 <a href="https://github.com/alphasabbir01-dev">
 <img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 </p>---
 
 <p align="center">
-  <b>☠️ THINK LIKE A HACKER • ACT ETHICALLY ☠️</b>
+<b>☠️ THINK LIKE A HACKER • ACT ETHICALLY ☠️</b>
+</p>
 </p><p align="center">
   <img src="https://img.shields.io/badge/MATRIX-GREEN-00FF41?style=for-the-badge"/>
 </p>

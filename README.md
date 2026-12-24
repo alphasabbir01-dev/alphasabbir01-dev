@@ -1,4 +1,4 @@
-"ALPHA SABBIR | ETHICAL HACKER" (file_0000000089cc920abb042387c97c6f15.png)
+![ALPHA SABBIR](file_0000000089cc920abb042387c97c6f15.png)
 
 <h1 align="center">☠️ ALPHA SABBIR ☠️</h1><h2 align="center">🟢 ETHICAL HACKER | CYBERSECURITY ENTHUSIAST</h2><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=600&lines=SYSTEM+ONLINE...;WELCOME+TO+MY+PROFILE;ETHICAL+HACKER;CYBERSECURITY+ENTHUSIAST;THINK+LIKE+A+HACKER" />

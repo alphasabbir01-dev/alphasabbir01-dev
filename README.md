@@ -1,17 +1,14 @@
-☠️ ALPHA SABBIR | ETHICAL HACKER
+"ALPHA SABBIR | ETHICAL HACKER" (matrix-banner.png)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&color=00FF41&center=true&vCenter=true&width=600&lines=SYSTEM+ONLINE...;WELCOME+TO+MY+PROFILE;ETHICAL+HACKER;CYBERSECURITY+ENTHUSIAST" />
-</p>---
+☠️ ALPHA SABBIR
 
-🟢 WHOAMI
+🟢 ETHICAL HACKER | CYBERSECURITY ENTHUSIAST
 
-Name       : Alpha Sabbir
-Username   : alphasabbir01-dev
-Identity   : Ethical Hacker
-Interest   : Cybersecurity
-Environment: Matrix
-Status     : Learning
+[+] SYSTEM       : ONLINE
+[+] USER         : ALPHA SABBIR
+[+] IDENTITY     : ETHICAL HACKER
+[+] ENVIRONMENT  : MATRIX
+[+] STATUS       : LEARNING
 
 ☠️ MY INTERESTS
 
@@ -22,20 +19,20 @@ Status     : Learning
 - 💻 Security Research
 - 🤖 Automation
 
-⚡ MY MISSION
+🟢 MY MISSION
 
-> Learn
-> Explore
-> Secure
-> Research
-> Improve
+> LEARN
+> EXPLORE
+> SECURE
+> RESEARCH
+> IMPROVE
 
-🟢 CONNECT WITH ME
+⚡ CONNECT WITH ME
 
-""GitHub" (https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black)" (https://github.com/alphasabbir01-dev)
+""GitHub" (https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black)" (https://github.com/alphasabbir01-dev)
 
 ---
 
 <p align="center">
-  <b>☠️ THINK LIKE A HACKER • ACT ETHICALLY ☠️</b>
+  ☠️ THINK LIKE A HACKER • ACT ETHICALLY ☠️
 </p>
